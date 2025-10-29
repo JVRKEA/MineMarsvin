@@ -54,6 +54,7 @@ public class MarsvinApp {
         if (!fundet) {
             System.out.println("Ingen marsvin med det navn.");
         }
+
     }
 
     private static void tilføjMarsvin() {
