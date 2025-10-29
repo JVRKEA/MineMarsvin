@@ -1,0 +1,4 @@
+Peppe;Brun;10
+Yellow;Hvid;15
+Miki;Brun;10
+Sofus;Sort;12
